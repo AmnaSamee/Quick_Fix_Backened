@@ -1,0 +1,6 @@
+2-pin
+3-pin
+USB
+Type-C
+Round
+Industrial

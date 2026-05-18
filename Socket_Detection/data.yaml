@@ -1,0 +1,26 @@
+# QuickFix Socket Detection — Dataset Configuration
+# This file is used during YOLOv8 training.
+# Run:  python Socket_Detection/train.py  (it auto-generates the correct paths)
+#
+# Manual setup: point 'path' to your dataset folder containing:
+#   images/train/   ← training images
+#   images/val/     ← validation images
+#   labels/train/   ← YOLO format .txt annotation files
+#   labels/val/
+
+path: Socket_Detection/dataset
+
+train: images/train
+val:   images/val
+
+# Number of socket classes
+nc: 6
+
+# Class names — MUST match the order used during labeling
+names:
+  0: 2-pin
+  1: 3-pin
+  2: USB
+  3: Type-C
+  4: Round
+  5: Industrial
